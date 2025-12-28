@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FB Marketplace Deleter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Marketplace Deleter</h1>
+
+    <div class="form-group">
+      <label for="deleteCount">Number of listings to delete:</label>
+      <input type="number" id="deleteCount" min="1" value="1" placeholder="Enter count">
+    </div>
+
+    <div class="form-group">
+      <label for="interval">Interval between deletions (seconds):</label>
+      <input type="number" id="interval" min="1" value="3" placeholder="Seconds">
+    </div>
+
+    <div class="button-group">
+      <button id="startBtn" class="btn btn-primary">Start Deleting</button>
+      <button id="stopBtn" class="btn btn-danger" disabled>Stop</button>
+    </div>
+
+    <div class="status-container">
+      <div id="status" class="status"></div>
+      <div id="progress" class="progress"></div>
+    </div>
+
+    <div class="instructions">
+      <p><strong>Instructions:</strong></p>
+      <ol>
+        <li>Go to your Facebook Marketplace dashboard</li>
+        <li>Navigate to "Your listings"</li>
+        <li>Set the number of listings to delete</li>
+        <li>Set the interval between deletions</li>
+        <li>Click "Start Deleting"</li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
